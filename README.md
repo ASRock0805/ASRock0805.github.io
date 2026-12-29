@@ -1,5 +1,7 @@
 # Yi-Xuan (Starke) Wang — Personal Site
 
+![Astro TypeScript](https://img.shields.io/badge/Astro-TypeScript-0F4C81?style=flat-square&labelColor=24292F) ![Bilingual CV](https://img.shields.io/badge/Bilingual-CV-0F766E?style=flat-square&labelColor=24292F) [![Live Personal Site](https://img.shields.io/badge/Live-Personal%20Site-9A3412?style=flat-square&labelColor=24292F)](https://asrock0805.github.io/) ![License MIT](https://img.shields.io/badge/License-MIT-15803D?style=flat-square&labelColor=24292F)
+
 Personal website, bilingual LaTeX-style CV, and engineering portfolio of
 Yi-Xuan (Starke) Wang: RF/OTA hardware validation, test automation, and
 modern web systems.
